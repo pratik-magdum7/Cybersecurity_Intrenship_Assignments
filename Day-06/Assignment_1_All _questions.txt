@@ -1,0 +1,68 @@
+* Day 6 :
+* Assignment: 1   ALL QUESTIONS :
+
+Q. Purpose of Linux directories
+
+/etc – Contains system configuration files.
+
+/home – Contains personal directories of normal users.
+
+/var – Stores variable data such as system logs and cache files.
+
+/usr – Contains user applications, utilities and libraries.
+
+/bin – Contains essential user commands.
+
+/sbin – Contains essential system administration commands.
+
+/tmp – Stores temporary files.
+
+
+Q. Why should root SSH login be disabled?
+Root SSH login should be disabled because the root account has complete administrative privileges over the Linux system. If an attacker gains access to the root account, they can control the entire system, modify or delete important files, and install malicious software.
+
+
+Q. What is a service in Linux?
+A service in Linux is a program that runs in the background and performs specific tasks without requiring direct user interaction.
+Examples: SSH service, network service etc.
+
+
+Q. What is the difference between start and enable?
+-Start: The start command runs a service immediately. It does not necessarily start automatically when the system boots.
+-Enable: The enable command configures a service to start automatically whenever the system boots.
+-sudo systemctl start ssh – starts SSH now.
+-sudo systemctl enable ssh – enables SSH to start automatically at boot.
+
+
+Q. Explain read (r), write (w), execute (x) permissions.
+Read (r): Allows a user to view the contents of a file or list the contents of a directory.
+Write (w): Allows a user to modify a file or create, delete and rename entries inside a directory.
+Execute (x): Allows a user to execute a file or access  a directory.
+
+
+Q. What happens if permissions are set to 777?
+If permissions are set to 777, everyone gets full access to the file or directory.
+Owner: Read, write and execute.
+Group: Read, write and execute.
+Others: Read, write and execute.
+
+
+Q. How do permissions help secure data?
+Linux permissions help secure data by controlling who can read, modify or execute files and directories.
+They prevent unauthorized users from accessing or modifying sensitive information and help protect the system from unwanted changes.
+
+
+Q. What does the x field indicate in /etc/passwd?
+The x field indicates that the user's password information is stored in the /etc/shadow file instead of being stored directly in /etc/passwd.  The /etc/shadow file stores password hashes and related password information and has restricted access.
+
+
+Q. Why are passwords not stored in /etc/passwd?
+Passwords are not stored in /etc/passwd because this file is readable by ordinary users.
+Storing password hashes in a separate file called /etc/shadow, which has restricted access,improves system security and protects sensitive password information from unauthorized access.s
+
+
+
+
+
+
+
